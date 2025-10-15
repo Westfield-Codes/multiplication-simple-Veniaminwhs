@@ -14,7 +14,10 @@
  * @return none
  */
 function main() {
-
+    let questions = 5;
+    let right = askQuestion (questions);
+    if (right == questions) alert("Perfect!");
+    else alert("You got " + right + " out of " + questions);
 }
 
 
@@ -24,7 +27,13 @@ function main() {
  * @return: {integer} right (0-questions)
  */
 function askQuestions(questions) {
-
+    let question = 1;
+    let right = 0;
+    while (question <= questions){
+        right += askQuestion(question);
+        question++;
+    }
+    return right;
 }
 
 
@@ -34,5 +43,9 @@ function askQuestions(questions) {
  * @return: {integer} correct (0 or 1) or {boolean} correct
  */
 function askQuestion(question){
-  
+    let right = 0;
+    while (question = 1 to questions);{
+        right += askQuestion(question);
+    }
+    return right;
 }
