@@ -15,7 +15,7 @@
  */
 function main() {
     let questions = 5;
-    let right = askQuestion (questions);
+    let right = askQuestions(questions);
     if (right == questions) alert("Perfect!");
     else alert("You got " + right + " out of " + questions);
 }
@@ -29,7 +29,7 @@ function main() {
 function askQuestions(questions) {
     let question = 1;
     let right = 0;
-    while (question <= questions){
+    while (question <= questions) {
         right += askQuestion(question);
         question++;
     }
@@ -43,9 +43,17 @@ function askQuestions(questions) {
  * @return: {integer} correct (0 or 1) or {boolean} correct
  */
 function askQuestion(question){
-    let right = 0;
-    while (question = 1 to questions);{
-        right += askQuestion(question);
+    let a = Math.floor(Math.random()*7)+3;
+    let b = Math.floor(Math.random()*7)+1;
+    let product = a * b;
+    let equation = "Question" + question + " : " + a + " * " + b;
+    let answer = prompt(equation);
+    if (answer == product) {
+        alert("Correct!");
+        return true;
     }
-    return right;
+    else {
+     alert("Incorrect! Product was " + product);
+     return right;
+    }
 }
