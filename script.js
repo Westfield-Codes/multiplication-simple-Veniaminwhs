@@ -54,6 +54,6 @@ function askQuestion(question){
     }
     else {
      alert("Incorrect! Product was " + product);
-     return right;
+     return false;
     }
 }
