@@ -27,7 +27,8 @@ function main() {
  * @return: {integer} right (0-questions)
  */
 function askQuestions(questions) {
-    for (let question = 1; right = 0; question++){
+    let question = 1;
+    for (let question = 1; question <= questions; question++){
         right += askQuestion(question);
     }
     return right;
